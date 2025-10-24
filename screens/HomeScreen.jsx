@@ -101,7 +101,7 @@ export default function HomeScreen({ route, navigation }) {
             </TouchableOpacity>
             <TouchableOpacity
                 style={[styles.button, styles.logoutButton]}
-                onPress={() => navigation.navigate("Login")}}
+                onPress={() => navigation.navigate("Login")}
             >
                 <Text style={styles.buttonText}>Sair</Text>
             </TouchableOpacity>
