@@ -376,27 +376,28 @@ node app.js
 
 ---
 
-**## 🚀 Correções Realizadas
+\*\*## 🚀 Correções Realizadas
 
 Durante o processo de correção, os seguintes arquivos foram modificados para restaurar a funcionalidade do aplicativo:
 
--   **`App.js`**: Corrigidas as extensões de arquivo nos imports (de `.tsx` para `.jsx`), um nome de componente com erro de digitação (`lloginScreen` para `LoginScreen`) e removida uma propriedade `id` inválida do `StackNavigator`.
+- **`App.js`**: Corrigidas as extensões de arquivo nos imports (de `.tsx` para `.jsx`), um nome de componente com erro de digitação (`lloginScreen` para `LoginScreen`) e removida uma propriedade `id` inválida do `StackNavigator`.
 
--   **`services/api.js`**: Corrigido um erro de digitação na função `deleteItem`, onde uma chamada de API era feita para um objeto inexistente (`jiraia`) em vez da instância correta do Axios (`api`).
+- **`services/api.js`**: Corrigido um erro de digitação na função `deleteItem`, onde uma chamada de API era feita para um objeto inexistente (`jiraia`) em vez da instância correta do Axios (`api`).
 
--   **`screens/LoginScreen.jsx`**: Corrigida a chamada da função `login` para usar as variáveis de estado corretas (`username`, `password`) em vez de variáveis indefinidas (`usuario`, `senha`).
+- **`screens/LoginScreen.jsx`**: Corrigida a chamada da função `login` para usar as variáveis de estado corretas (`username`, `password`) em vez de variáveis indefinidas (`usuario`, `senha`).
 
--   **`screens/RegisterScreen.jsx`**: Removida uma linha de código inválida (`abc da amazonia`) que causava um erro de sintaxe fatal dentro da função `handleRegister`.
+- **`screens/RegisterScreen.jsx`**: Removida uma linha de código inválida (`abc da amazonia`) que causava um erro de sintaxe fatal dentro da função `handleRegister`.
 
--   **`screens/HomeScreen.jsx`**: Múltiplas correções:
-    -   Removido um `return null` que bloqueava a busca de dados no `useEffect`.
-    -   Corrigidas palavras-chave de sintaxe assíncrona (`esperar` para `await` e `asincrono` para `async`).
-    -   Corrigido um erro de digitação no prop `onPress` de um `TouchableOpacity` (`onPresz` para `onPress`).
+- **`screens/HomeScreen.jsx`**: Múltiplas correções:
 
--   **`components/ItemList.jsx`**: Removidos caracteres inválidos (`lll;;;...`) no final de uma declaração de importação que causava um erro de sintaxe.
+  - Removido um `return null` que bloqueava a busca de dados no `useEffect`.
+  - Corrigidas palavras-chave de sintaxe assíncrona (`esperar` para `await` e `asincrono` para `async`).
+  - Corrigido um erro de digitação no prop `onPress` de um `TouchableOpacity` (`onPresz` para `onPress`).
 
--   **`components/ListItem.jsx`**: Corrigido um erro de digitação na importação do `react-native` (`react-Nãonative` para `react-native`).
+- **`components/ItemList.jsx`**: Removidos caracteres inválidos (`lll;;;...`) no final de uma declaração de importação que causava um erro de sintaxe.
 
-**🚀 Boa sorte no desenvolvimento! Sucesso na entrega do projeto!****
+- **`components/ListItem.jsx`**: Corrigido um erro de digitação na importação do `react-native` (`react-Nãonative` para `react-native`).
 
-_TechCorp Solutions - Departamento de Desenvolvimento Mobile_
+**🚀 Boa sorte no desenvolvimento! Sucesso na entrega do projeto!\*\***
+
+_Desenvolvido por Gabriel Lucena Full Stack Dev - [Portfólio](https://portfolio-lilac-six-gl6ew4bgvc.vercel.app/)_
